@@ -82,7 +82,7 @@ skills/                                  <- this repo (marketplace name: "skills
 └── data/                                <- source text for the Sources tables; never installed
 ```
 
-To add a skill: create `skills/<plugin>/` with `plugin.json` and `skills/<name>/SKILL.md`, and add an entry to `.claude-plugin/marketplace.json` with a `description` (what it does and when to use it) and a `category` (`data`, `dbt`, `code-quality`, `agents`, `backend`, `business`, or `skills`). The [catalog](#catalog) is built from those entries. skills.sh ignores the plugin layer and picks up every `SKILL.md`.
+To add a skill: create `skills/<plugin>/` with `plugin.json` and `skills/<name>/SKILL.md`, and add an entry to `.claude-plugin/marketplace.json` with a `description` (what it does and when to use it) and a `category` (`data`, `dbt`, `presentations`, `code-quality`, `packaging`, `agents`, `infra`, `gaming`, `business`, or `skills`). The [catalog](#catalog) is built from those entries. skills.sh ignores the plugin layer and picks up every `SKILL.md`.
 
 `.gitignore` ignores everything by default and lists what gets published, so other files at the repo root stay local.
 

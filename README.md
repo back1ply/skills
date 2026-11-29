@@ -1,6 +1,6 @@
 # Skills
 
-40 agent skills in 37 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
+41 agent skills in 38 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Open_Standard-blue.svg)](https://agentskills.io)
@@ -34,8 +34,6 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `writing-dax-measures` | Write, review, and debug DAX measures for Power BI and Analysis Services. Use for new calculations, time intelligence, filter context bugs, or slow measures. |
 | `etl-pipeline-design` | Design, evaluate, and troubleshoot ETL/ELT pipelines. Use for ingestion, orchestration, batch vs streaming, medallion layers, or a failing pipeline. |
 | `kpi-checklists` | Define and implement KPIs, from strategy to a live dashboard. Use when designing a KPI system, scorecard, KPI tree, or management reporting. |
-| `data-storytelling` | Critique and build charts, slides, and data presentations around audience and message. Use when reviewing a chart or deck, or planning a data story. |
-| `deck-ai-tells` | Audit and build slide decks so they don't read as AI-made, strongest tells first. Use when a deck looks AI-generated or you build one with an AI tool. |
 | `sqlserver-postgres-indexing` | Diagnose slow queries and design indexes on SQL Server and PostgreSQL by thinking like the engine. Use for slow queries, execution plans, or index design. |
 
 ### dbt
@@ -46,6 +44,13 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `dbt-agentic-dev` | Design and review agent workflows that write, test, and ship dbt models, from prompt to validated PR. Use when building or reviewing AI-driven dbt development. |
 | `dbt-compute-cost` | Cut dbt warehouse spend and run time with dbt State, right-sizing, and v2 tooling. Use when dbt runs or CI are slow or expensive, or planning a v2 migration. |
 
+### Charts and presentations
+
+| Plugin | What it does |
+|---|---|
+| `data-storytelling` | Critique and build charts, slides, and data presentations around audience and message. Use when reviewing a chart or deck, or planning a data story. |
+| `deck-ai-tells` | Audit and build slide decks so they don't read as AI-made, strongest tells first. Use when a deck looks AI-generated or you build one with an AI tool. |
+
 ### Code quality and design
 
 | Plugin | What it does |
@@ -53,6 +58,11 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `arjancodes-playbook` | Pythonic design patterns, clean architecture, typing, and testing (from ArjanCodes). Use when choosing or implementing a design pattern in Python. |
 | `quality-pass` | One-command quality pass that sends each changed file to the best installed review skill. Use after changing code and before committing. |
 | `designite-skills` | Designite-style code smell analysis for Java, C#, and Python with open-source tools. Use for design-smell, architecture-smell, or technical-debt reviews. ([README](skills/designite-skills/README.md)) |
+
+### Packaging and CLIs
+
+| Plugin | What it does |
+|---|---|
 | `python-cli-packaging` | Build, convert, and audit installable Python CLIs for humans and AI agents. Use when packaging scripts into a CLI, reviewing a CLI repo, or making one agent-friendly. |
 | `python-library-packaging` | Build, convert, and audit importable Python libraries: public API, type completeness, tested dependency bounds, deprecations, and library-safe logging. Use when packaging reusable code as a library or reviewing a library repo before release. |
 | `python-release-automation` | Set up, run, and audit Python package releases from GitHub to PyPI: version and changelog gates, tests on the tagged commit, build once, trusted publishing behind approval, yanking, and a hardened workflow. Use when creating a release workflow, cutting a release, or recovering from a bad one. |
@@ -65,6 +75,7 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `channel-artifact` | Build interactive localhost HTML artifacts wired to a live Claude Code session through a channel plugin. Use when you want a UI you can pin questions on. |
 | `humanitys-last-prompt-engineer` | Prompt engineering techniques, role templates, and scoring frameworks. Use when writing, fixing, or improving a prompt. |
 | `improve-system` | Review your agent setup, capture learnings, audit for rot, and recap sessions. Run regularly to keep your setup improving. |
+| `mcp-security` | Review and harden MCP servers, clients, and agent tool setups (OWASP MCP Top 10). Use when building, installing, or auditing an MCP server or agent config. |
 | `agentic-debugging` | Debug code nobody fully understands by separating facts from hypotheses and eliminating causes. Use when an agent's root-cause claim is unproven or a fix didn't work. |
 | `agentic-review-loop` | Set up, run, and measure a team AI code review loop with a per-reviewer scorecard. Use when designing or tuning AI pull-request review for a team. |
 | `agent-orchestration-checklist` | Hand big coding tasks to an orchestrator agent and judge the result without reading every line. Use before delegating large work to sub-agents. |
@@ -74,13 +85,18 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `agent-distraction` | Keep coding agents off side quests caused by stale CLAUDE.md lines, old specs and dead TODOs: four CLAUDE.md rules, ticket status tags, and a sweep that finds outdated notes with a history check. Use when an agent builds dropped features or follows docs over code. |
 | `tldr` | End every reply with a ten-second bottom line: visual, readable on its own, with at most one decision. Use by starting a chat with /tldr when long replies and too many questions slow you down. |
 
-### Backend, infrastructure, and security
+### Infrastructure and observability
 
 | Plugin | What it does |
 |---|---|
-| `mcp-security` | Review and harden MCP servers, clients, and agent tool setups (OWASP MCP Top 10). Use when building, installing, or auditing an MCP server or agent config. |
 | `server-capacity-tuning` | Find what limits a small server's capacity and pick the fixes that raise it. Use for load testing, capacity planning, or EMFILE, OOM, and iowait problems. |
 | `go-observability` | Review and build logs, metrics, alerts, profiles, and traces for Go services. Use when adding or auditing observability in a Go service. |
+
+### Gaming
+
+| Plugin | What it does |
+|---|---|
+| `nvidia-profile-inspector` | Script NVIDIA Profile Inspector to apply, back up, and verify per-game NVIDIA driver settings (power mode, low latency, threaded optimization, any setting by ID) without the NVIDIA Control Panel. Use when changing NVIDIA settings for a game, importing a .nip file, or fixing an import that silently did nothing. |
 
 ### Business
 
@@ -171,7 +187,7 @@ skills/                                  <- this repo (marketplace name: "skills
 └── data/                                <- source text for the Sources tables; never installed
 ```
 
-To add a skill: create `skills/<plugin>/` with `plugin.json` and `skills/<name>/SKILL.md`, and add an entry to `.claude-plugin/marketplace.json` with a `description` (what it does and when to use it) and a `category` (`data`, `dbt`, `code-quality`, `agents`, `backend`, `business`, or `skills`). The [catalog](#catalog) is built from those entries. skills.sh ignores the plugin layer and picks up every `SKILL.md`.
+To add a skill: create `skills/<plugin>/` with `plugin.json` and `skills/<name>/SKILL.md`, and add an entry to `.claude-plugin/marketplace.json` with a `description` (what it does and when to use it) and a `category` (`data`, `dbt`, `presentations`, `code-quality`, `packaging`, `agents`, `infra`, `gaming`, `business`, or `skills`). The [catalog](#catalog) is built from those entries. skills.sh ignores the plugin layer and picks up every `SKILL.md`.
 
 `.gitignore` ignores everything by default and lists what gets published, so other files at the repo root stay local.
 

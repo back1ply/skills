@@ -1,0 +1,17 @@
+{
+  "name": "nvidia-profile-inspector",
+  "description": "Script NVIDIA Profile Inspector to apply, back up, and verify per-game NVIDIA driver settings (power mode, low latency, threaded optimization, any setting by ID) without the NVIDIA Control Panel.",
+  "author": {
+    "name": "back1ply"
+  },
+  "homepage": "https://github.com/back1ply/skills",
+  "repository": "https://github.com/back1ply/skills",
+  "license": "MIT",
+  "keywords": [
+    "nvidia",
+    "gpu",
+    "driver-profiles",
+    "gaming",
+    "windows"
+  ]
+}

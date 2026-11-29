@@ -11,9 +11,12 @@ README_TEMPLATE = "tools/readme_template.md"
 CATEGORIES = {
     "data": "Data and BI",
     "dbt": "dbt",
+    "presentations": "Charts and presentations",
     "code-quality": "Code quality and design",
+    "packaging": "Packaging and CLIs",
     "agents": "Working with coding agents",
-    "backend": "Backend, infrastructure, and security",
+    "infra": "Infrastructure and observability",
+    "gaming": "Gaming",
     "business": "Business",
     "skills": "Making and managing skills",
 }

@@ -160,7 +160,7 @@
         "charts",
         "bi"
       ],
-      "category": "data"
+      "category": "presentations"
     },
     {
       "name": "deck-ai-tells",
@@ -174,7 +174,7 @@
         "ai-slop",
         "design-review"
       ],
-      "category": "data"
+      "category": "presentations"
     },
     {
       "name": "quality-pass",
@@ -272,7 +272,7 @@
         "owasp",
         "ai-agents"
       ],
-      "category": "backend"
+      "category": "agents"
     },
     {
       "name": "saas-ai-moats",
@@ -300,7 +300,7 @@
         "sqlite",
         "linux"
       ],
-      "category": "backend"
+      "category": "infra"
     },
     {
       "name": "go-observability",
@@ -317,7 +317,7 @@
         "pprof",
         "opentelemetry"
       ],
-      "category": "backend"
+      "category": "infra"
     },
     {
       "name": "sqlserver-postgres-indexing",
@@ -446,7 +446,7 @@
         "pyproject",
         "ai-agents"
       ],
-      "category": "code-quality"
+      "category": "packaging"
     },
     {
       "name": "python-library-packaging",
@@ -462,7 +462,7 @@
         "typing",
         "pypi"
       ],
-      "category": "code-quality"
+      "category": "packaging"
     },
     {
       "name": "python-release-automation",
@@ -478,7 +478,7 @@
         "changelog",
         "uv"
       ],
-      "category": "code-quality"
+      "category": "packaging"
     },
     {
       "name": "agent-friendly-cli",
@@ -494,7 +494,7 @@
         "exit-codes",
         "json"
       ],
-      "category": "code-quality"
+      "category": "packaging"
     },
     {
       "name": "lean-spec",
@@ -536,6 +536,20 @@
         "communication"
       ],
       "category": "agents"
+    },
+    {
+      "name": "nvidia-profile-inspector",
+      "description": "Script NVIDIA Profile Inspector to apply, back up, and verify per-game NVIDIA driver settings (power mode, low latency, threaded optimization, any setting by ID) without the NVIDIA Control Panel. Use when changing NVIDIA settings for a game, importing a .nip file, or fixing an import that silently did nothing.",
+      "source": "./skills/nvidia-profile-inspector",
+      "license": "MIT",
+      "keywords": [
+        "nvidia",
+        "gpu",
+        "driver-profiles",
+        "gaming",
+        "windows"
+      ],
+      "category": "gaming"
     }
   ]
 }
