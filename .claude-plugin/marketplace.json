@@ -632,6 +632,20 @@
         "backfill"
       ],
       "category": "data"
+    },
+    {
+      "name": "windows-malware-check",
+      "description": "Read-only check of a Windows PC for malware and proxyware (apps that sell your internet connection). Use when a PC might be infected or internet data runs out too fast.",
+      "source": "./skills/windows-malware-check",
+      "license": "MIT",
+      "keywords": [
+        "windows",
+        "security",
+        "malware",
+        "proxyware",
+        "defender"
+      ],
+      "category": "infra"
     }
   ]
 }

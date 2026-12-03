@@ -1,6 +1,6 @@
 # Skills
 
-47 agent skills in 44 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
+48 agent skills in 45 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Open_Standard-blue.svg)](https://agentskills.io)
@@ -96,6 +96,7 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 |---|---|
 | `server-capacity-tuning` | Find what limits a small server's capacity and pick the fixes that raise it. Use for load testing, capacity planning, or EMFILE, OOM, and iowait problems. |
 | `go-observability` | Review and build logs, metrics, alerts, profiles, and traces for Go services. Use when adding or auditing observability in a Go service. |
+| `windows-malware-check` | Read-only check of a Windows PC for malware and proxyware (apps that sell your internet connection). Use when a PC might be infected or internet data runs out too fast. |
 
 ### Gaming
 
