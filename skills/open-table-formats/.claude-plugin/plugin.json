@@ -1,0 +1,18 @@
+{
+  "name": "open-table-formats",
+  "description": "Choose and operate Iceberg, Delta Lake, Hudi and DuckLake tables",
+  "author": {
+    "name": "back1ply"
+  },
+  "homepage": "https://github.com/back1ply/skills",
+  "repository": "https://github.com/back1ply/skills",
+  "license": "MIT",
+  "keywords": [
+    "iceberg",
+    "delta-lake",
+    "hudi",
+    "lakehouse",
+    "table-format",
+    "ducklake"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "parquet-layout",
+  "description": "Design and debug Parquet layouts from the file's internals",
+  "author": {
+    "name": "back1ply"
+  },
+  "homepage": "https://github.com/back1ply/skills",
+  "repository": "https://github.com/back1ply/skills",
+  "license": "MIT",
+  "keywords": [
+    "parquet",
+    "columnar",
+    "file-format",
+    "data-lake",
+    "compression"
+  ]
+}

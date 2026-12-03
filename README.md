@@ -1,6 +1,6 @@
 # Skills
 
-42 agent skills in 39 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
+47 agent skills in 44 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Open_Standard-blue.svg)](https://agentskills.io)
@@ -35,6 +35,11 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | `etl-pipeline-design` | Design, evaluate, and troubleshoot ETL/ELT pipelines. Use for ingestion, orchestration, batch vs streaming, medallion layers, or a failing pipeline. |
 | `kpi-checklists` | Define and implement KPIs, from strategy to a live dashboard. Use when designing a KPI system, scorecard, KPI tree, or management reporting. |
 | `sqlserver-postgres-indexing` | Diagnose slow queries and design indexes on SQL Server and PostgreSQL by thinking like the engine. Use for slow queries, execution plans, or index design. |
+| `spark-tuning` | Diagnose and fix slow or failing Apache Spark jobs from the execution model. Use for spill, skew, OOM, shuffle partitions, join strategy, small files, PySpark UDFs, or Structured Streaming tuning. |
+| `parquet-layout` | Design and debug Parquet layouts from the file's internals. Use for row group and file sizing, sort and partition columns, codecs, predicate pushdown that does not skip, small files, or schema evolution. |
+| `dimensional-modeling` | Design and review Kimball dimensional models. Use when declaring a fact table's grain, building star schemas, choosing an SCD type, loading facts idempotently, fixing double-counted totals, or testing a model. |
+| `open-table-formats` | Choose and operate Iceberg, Delta Lake, Hudi and DuckLake tables. Use for copy-on-write vs merge-on-read, commit conflicts, time travel, compaction, snapshot expiry, orphan files, or catalogs. |
+| `data-system-design` | Design and review data platforms from consumer requirements to correct, operable pipelines. Use when planning a pipeline, deciding on streaming, making reruns and backfills safe, or a job succeeds but the data is wrong. |
 
 ### dbt
 

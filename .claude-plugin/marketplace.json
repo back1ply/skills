@@ -558,6 +558,80 @@
       "license": "MIT",
       "keywords": [],
       "category": "gaming"
+    },
+    {
+      "name": "spark-tuning",
+      "description": "Diagnose and fix slow or failing Apache Spark jobs from the execution model. Use for spill, skew, OOM, shuffle partitions, join strategy, small files, PySpark UDFs, or Structured Streaming tuning.",
+      "source": "./skills/spark-tuning",
+      "license": "MIT",
+      "keywords": [
+        "spark",
+        "pyspark",
+        "performance",
+        "tuning",
+        "spark-ui",
+        "structured-streaming"
+      ],
+      "category": "data"
+    },
+    {
+      "name": "parquet-layout",
+      "description": "Design and debug Parquet layouts from the file's internals. Use for row group and file sizing, sort and partition columns, codecs, predicate pushdown that does not skip, small files, or schema evolution.",
+      "source": "./skills/parquet-layout",
+      "license": "MIT",
+      "keywords": [
+        "parquet",
+        "columnar",
+        "file-format",
+        "data-lake",
+        "compression"
+      ],
+      "category": "data"
+    },
+    {
+      "name": "dimensional-modeling",
+      "description": "Design and review Kimball dimensional models. Use when declaring a fact table's grain, building star schemas, choosing an SCD type, loading facts idempotently, fixing double-counted totals, or testing a model.",
+      "source": "./skills/dimensional-modeling",
+      "license": "MIT",
+      "keywords": [
+        "data-modeling",
+        "kimball",
+        "star-schema",
+        "scd",
+        "data-warehouse",
+        "dbt"
+      ],
+      "category": "data"
+    },
+    {
+      "name": "open-table-formats",
+      "description": "Choose and operate Iceberg, Delta Lake, Hudi and DuckLake tables. Use for copy-on-write vs merge-on-read, commit conflicts, time travel, compaction, snapshot expiry, orphan files, or catalogs.",
+      "source": "./skills/open-table-formats",
+      "license": "MIT",
+      "keywords": [
+        "iceberg",
+        "delta-lake",
+        "hudi",
+        "lakehouse",
+        "table-format",
+        "ducklake"
+      ],
+      "category": "data"
+    },
+    {
+      "name": "data-system-design",
+      "description": "Design and review data platforms from consumer requirements to correct, operable pipelines. Use when planning a pipeline, deciding on streaming, making reruns and backfills safe, or a job succeeds but the data is wrong.",
+      "source": "./skills/data-system-design",
+      "license": "MIT",
+      "keywords": [
+        "data-engineering",
+        "system-design",
+        "data-pipelines",
+        "data-quality",
+        "idempotency",
+        "backfill"
+      ],
+      "category": "data"
     }
   ]
 }
