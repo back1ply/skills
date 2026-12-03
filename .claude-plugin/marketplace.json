@@ -550,6 +550,14 @@
         "windows"
       ],
       "category": "gaming"
+    },
+    {
+      "name": "ai-gamedev-playbook",
+      "description": "Direct AI coding agents through making a game the way a small studio would: handover files as memory, a decisions and rejections log, proof instead of done, determinism, playtest tooling, measured performance, and many agents at once. Use when starting or auditing a game project built with Claude Code, Codex or similar agents.",
+      "source": "./skills/ai-gamedev-playbook",
+      "license": "MIT",
+      "keywords": [],
+      "category": "gaming"
     }
   ]
 }

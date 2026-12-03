@@ -34,6 +34,8 @@ skills/plugins/
 !data/raw/**
 !data/articles/
 !data/articles/**
+# Reddit posts carry no licence to redistribute: keep their text local only
+data/articles/reddit.com_*
 
 # Design specs and docs
 !docs/

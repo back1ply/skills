@@ -1,6 +1,6 @@
 # Skills
 
-41 agent skills in 38 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
+42 agent skills in 39 plugins, for data work, dbt, code quality, and working with coding agents. Each plugin installs on its own.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Open_Standard-blue.svg)](https://agentskills.io)
@@ -97,6 +97,7 @@ Add `-g` to install globally, or `-a claude-code` to target one agent.
 | Plugin | What it does |
 |---|---|
 | `nvidia-profile-inspector` | Script NVIDIA Profile Inspector to apply, back up, and verify per-game NVIDIA driver settings (power mode, low latency, threaded optimization, any setting by ID) without the NVIDIA Control Panel. Use when changing NVIDIA settings for a game, importing a .nip file, or fixing an import that silently did nothing. |
+| `ai-gamedev-playbook` | Direct AI coding agents through making a game the way a small studio would: handover files as memory, a decisions and rejections log, proof instead of done, determinism, playtest tooling, measured performance, and many agents at once. Use when starting or auditing a game project built with Claude Code, Codex or similar agents. |
 
 ### Business
 
@@ -163,6 +164,7 @@ Built with `article-to-skill`. Article text is in `data/articles/<id>.json`. Reg
 |---|---|---|
 | `agentic-debugging` | Debugs code nobody on hand fully understands (agent-written, unfamiliar, or too large to read) by treating the bug as a constraint satisfaction problem, using Cindy Sridharan's two-tier framework (facts vs hypotheses), a control vs variable comparison, a hypotheses-by-fact matrix, progressive signal discovery, and elimination-only adversarial review. | [How to effectively debug when you no longer understand the code](https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b) |
 | `agentic-review-loop` | Sets up, runs and measures a team-wide AI code review loop where each developer fires their own review skill at pull requests, the author's agent answers every finding (fix, decline, refute), a human reviews last, and a scorecard rates each review skill on precision and depth, using Robin Wieruch's process and three weeks of numbers. | [Toward a Self-Improving Agentic Code Review Loop](https://www.robinwieruch.de/agentic-code-review-loop/) |
+| `ai-gamedev-playbook` | Directs AI coding agents through making a game the way a small studio would, with a short handover file as the agent's memory, a decisions and rejections log, proof instead of "done", deterministic simulation, playtest tooling (bots, dev menus, bug-capture keys), measured performance, and rules for running many agents at once. | [What I've learned making games with AI coding agents](https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/) |
 | `deck-ai-tells` | Audits and builds slide decks so they don't read as AI-made, fixing first the tells that actually separated 94 AI slides from 100 real slides by consulting firms and banks in a side-by-side comparison. | [A complete guide to making your decks not AI](https://aa-not-ai-decks.vercel.app/not-ai-decks-guide.md) |
 | `server-capacity-tuning` | Finds what limits how many users a single small server can handle (CPU, memory, file descriptors, disk sync, or the load generator itself) and picks the optimizations that raise it, using results from the $12 Server Challenge (about 30 web servers on 1 vCPU / 2 GB with SQLite). | [Challenge repo, batch-2 report](https://github.com/arjaythedev/twelve-dollar-server-challenge/blob/main/benchmarks/batch-2.md) |
 <!-- articles:end -->
