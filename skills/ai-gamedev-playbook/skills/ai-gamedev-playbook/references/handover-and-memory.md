@@ -1,6 +1,6 @@
 # Handover and memory: the files the agent reads
 
-Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 1, 4, 5, 16 and the comments. Details are as the post describes them.
+Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 1, 4, 5, 16 and the comments, plus section 5 of u/SushiMasterPro's idle-RPG post (https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/, 2026-11-29). Details are as the posts describe them.
 
 ## Contents
 - What goes in the always-read file
@@ -28,6 +28,7 @@ Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_m
 - The author's file reached about 40,000 tokens; every agent read icon decisions before touching combat. Helper agents told to "read the whole handover first" ran out of room and came back with nothing.
 - Always-read: what the game is, how the owner works, hard rules. Decisions and lessons go in a folder with an index, one line each; the agent reads only what its work touches.
 - Comment variant: a small "menu" file read every time that says which other file to read for which kind of work. Another: a separate ARCHITECTURE.md for broad strokes, rules in the handover.
+- A live game's memory also holds player issues, promised supporter items, unfinished features and release restrictions. Adding more memory files stops helping: put the critical rules at the top of the memory index and archive resolved cases (idle-RPG post).
 
 ## Status file
 - Separate from the rules: what was just done, what waits on the owner, open threads, commits waiting to push.

@@ -1,6 +1,6 @@
 # Many agents, git and code health
 
-Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 11-15. Numbers are the author's, per the article (2026).
+Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 11-15; "A release gate the agent can't talk past" comes from u/SushiMasterPro's idle-RPG post (https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/, 2026-11-29). Numbers are the authors', per the posts (2026).
 
 ## Contents
 - Sessions
@@ -8,6 +8,7 @@ Source: "What I've learned making games with AI coding agents" (https://www.redd
 - Helpers and review sessions
 - Unattended runs
 - Version control and shipping
+- A release gate the agent can't talk past
 - Code health rules
 - Don'ts
 - What it costs
@@ -40,6 +41,14 @@ Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_m
 - Stage files by name: `git add -A` swept another session's half-done work into a commit, twice. No skipping hooks; no amending commits that may be pushed.
 - Two logs: commit message = technical record; changelog = plain sentences for players, no file names. One script adds the entry and bumps the version everywhere.
 - Builds only on request; never delete old builds; keep every version's zip for comparison.
+
+## A release gate the agent can't talk past
+Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/#:~:text=3.%20Multiple%20Claude%20sessions
+For several features in parallel (one worktree and branch each) shipped through one live game:
+- **Release requirements live in commit trailers** (e.g. a line saying a change needs balance approval), so the gate reads them from git, not from anyone's memory.
+- **A release script blocks** every feature whose approval is still missing. It holds even when the owner tells the agent "ship it": the agent can't override the gate by being helpful.
+- **A deploy guard** refuses to publish a build older than the live one (a stale worktree can't roll the game back).
+- These exist because something went wrong once; add the guard after the first incident, not the third.
 
 ## Code health rules
 Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/#:~:text=11.%20Code%20health

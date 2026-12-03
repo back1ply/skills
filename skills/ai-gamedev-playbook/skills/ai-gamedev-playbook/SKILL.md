@@ -1,11 +1,11 @@
 ---
 name: ai-gamedev-playbook
-description: Directs AI coding agents through making a game the way a small studio would, with a short handover file as the agent's memory, a decisions and rejections log, proof instead of "done", deterministic simulation, playtest tooling (bots, dev menus, bug-capture keys), measured performance, and rules for running many agents at once. Use when starting a game project with Claude Code, Codex or similar agents, writing or trimming a game's AGENTS.md or CLAUDE.md, an agent keeps re-proposing rejected ideas or reporting "done" without evidence, setting up playtests or a debug menu, or auditing an existing AI-built game against these habits ("which of these do we already do?").
+description: Directs AI coding agents through making a game the way a small studio would, with a short handover file as the agent's memory, a decisions and rejections log, proof instead of "done", deterministic simulation, playtest tooling (bots, dev menus, bug-capture keys), measured performance, release gates for many parallel agents, and the first ten minutes of play. Use when starting a game project with Claude Code, Codex or similar agents, writing or trimming a game's AGENTS.md or CLAUDE.md, an agent keeps re-proposing rejected ideas or reporting "done" without evidence, setting up playtests, a debug menu or a release gate, or auditing an existing AI-built game against these habits ("which of these do we already do?").
 ---
 
 # AI game-dev playbook
 
-Distilled from "What I've learned making games with AI coding agents" (u/Sirramza, a game developer since 2004, r/ClaudeGameDev, 2026-11-29) and its comment thread. Detail in `references/`:
+Distilled from "What I've learned making games with AI coding agents" (u/Sirramza, a game developer since 2004, r/ClaudeGameDev, 2026-11-29) and its comment thread, plus 1 more: see Sources. Detail in `references/`:
 [handover-and-memory.md](references/handover-and-memory.md) · [planning-and-prototyping.md](references/planning-and-prototyping.md) · [prompting-and-proof.md](references/prompting-and-proof.md) · [determinism-tests-performance.md](references/determinism-tests-performance.md) · [playtest-tooling.md](references/playtest-tooling.md) · [agents-git-and-code-health.md](references/agents-git-and-code-health.md)
 
 ## Core mental model
@@ -41,11 +41,15 @@ Distilled from "What I've learned making games with AI coding agents" (u/Sirramz
 | Dev/cheat menu or saved checkpoints to reach any point fast; a key that files a bug report | playtest-tooling |
 | A bot that plays long sessions and keeps a journal | playtest-tooling |
 | Agent commits, never pushes; files staged by name; one agent per file set | agents-git-and-code-health |
+| A release script blocks features awaiting the owner's approval (recorded in commit trailers), even when told to ship | agents-git-and-code-health |
+| A recurring class of bug report has a triage file of known causes, checked before any code changes | prompting-and-proof |
+| Someone new has played the first ten minutes cold, and the game teaches the goal first | playtest-tooling |
 
 ## Rules of thumb
 - Write the split down literally: "Ask when a design decision is theirs (looks, balance philosophy, lore, what goes in). Do the obvious engineering yourself."
 - Only the owner makes rules, in their own words, narrow at first. An agent that writes its own rules turns "use the blue button" into "the owner hates red".
 - Prompts have five parts: what's wrong, where it was seen, what done looks like, what not to touch, how to prove it. Add "find out why before changing anything".
+- Treat AI review findings as hypotheses to reproduce: one review of a live game listed 20 "critical" bugs and none were real ([idle-RPG post](https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/#:~:text=6.%20Things%20Claude%20still%20struggles%20with)).
 - Give a theory as a question ("I think it might be the shadows, measure it"), never as a fact.
 - A test that fails outside the change: stop and report it. Don't edit the test, and don't fix unrelated code in passing.
 - Read a check's last line, not only its exit code. A bench must prove it measured the thing (count what it exercised).
@@ -64,3 +68,4 @@ Distilled from "What I've learned making games with AI coding agents" (u/Sirramz
 | Article | Author / site | Date | Used for |
 |---|---|---|---|
 | [What I've learned making games with AI coding agents](https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/) | u/Sirramza (Ramza Engine), r/ClaudeGameDev, plus commenters | 2026-11-29 | Everything; comments for playtest tooling, audit workflow, review gates |
+| [My idle RPG went from 600 to 1800+ daily players in three weeks](https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/) | u/SushiMasterPro (DragonScape Idle), r/ClaudeGameDev, plus commenters | 2026-11-29 | Triage skills for recurring reports, the release gate, tester-only features, memory upkeep, review false positives; comments for the first ten minutes |

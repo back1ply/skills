@@ -1,6 +1,6 @@
 # Prompting and proof
 
-Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 6 and 7. Details are as the post describes them.
+Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), sections 6 and 7; "Recurring problem classes" and the review numbers come from u/SushiMasterPro's idle-RPG post (https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/, 2026-11-29). Details are as the posts describe them.
 
 ## Contents
 - The five-part prompt
@@ -8,6 +8,7 @@ Source: "What I've learned making games with AI coding agents" (https://www.redd
 - Standing lines
 - Proof by kind of change
 - Tests that lie
+- Recurring problem classes
 - Distrust agreement
 
 ## The five-part prompt
@@ -52,6 +53,15 @@ Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_m
 - **A failing test outside the change**: stop and tell the owner. Don't change the test, don't "fix" unrelated code. It may be a real bug or a test guarding a decision the agent doesn't know.
 - From the comments: "test your testing", ask the agent what the tests are missing (Mirar).
 
+## Recurring problem classes
+Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/#:~:text=1.%20Investigate%20before%20fixing
+- When one kind of report keeps coming (lost items, lost progress, sync), the agent's reflex is to rewrite the critical system. Give that class its own skill instead.
+- **Triage skill**: every known cause of that problem, written down, so the agent checks known causes before touching code. In the idle-RPG game, most "lost progress" reports turned out to involve no data loss at all.
+- **Recovery rule**: compare against backups first, and only ever *add* missing progress, never overwrite existing progress.
+- **Audit skill that remembers**: an investigation (e.g. what drives server cost) keeps a log of earlier findings and fixes, so each run starts where the last one ended.
+- **First action**: the second time a class of bug report arrives, start its triage file.
+
 ## Distrust agreement
 - A helper asked to check a theory tends to confirm it. A review claimed meshes had "5-6x the points they need"; measured, that held only comparing close-up with far LOD, and the gain was small. Ask for the measurement, not the opinion.
+- Automated reviews over-report: one AI code review of the idle RPG listed 20 critical bugs, none of them real (per the post, 2026). Treat review findings as hypotheses to reproduce, not as a to-do list.
 - Comment pattern (grimbelch): the working agent gets a pass/fail review from a separate, stronger model that reads the brief, goals, code and a blast-radius analysis. Commit only on pass; two more revision rounds, then summarise and ask the human. Three rounds gives room to self-correct without chasing dead ends. Long or complex items get a second reviewer, and both must pass.

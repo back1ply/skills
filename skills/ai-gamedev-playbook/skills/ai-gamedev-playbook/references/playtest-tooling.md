@@ -1,11 +1,13 @@
 # Playtest tooling and looks
 
-Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), section 10 and the comment thread. Comment ideas are credited by username.
+Source: "What I've learned making games with AI coding agents" (https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/, 2026-11-29), section 10 and the comment thread; "Tester-only features" and "The first ten minutes" come from u/SushiMasterPro's idle-RPG post and its comments (https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/, 2026-11-29). Comment ideas are credited by username.
 
 ## Contents
 - Tools that improve feedback to the agent
 - Reaching any point of the game fast
 - Bots and personas
+- Tester-only features
+- The first ten minutes
 - Giving the agent eyes
 - Looks behind switches
 - Art direction
@@ -28,6 +30,19 @@ The owner must still play, but shouldn't replay hours to reach the thing that ch
 - Sirramza: a bot that plays the main loop, saving/loading and menus for hours and journals what it sees; worth it for big games only (tokens, time).
 - Dragonheart91: persona bots for player types that play by controlling the mouse and taking screenshots, with **no prior knowledge** beyond a per-persona notes file. They report confusion, unexpected interactions, bugs and perceived bugs, and emotional beats per persona. Good for bugs and inconsistencies; poor at judging "fun".
 - Meleoffs: enforcement through Claude Code hooks/mods made unattended multi-hour simulations safe: "easier to enforce it programmatically than hope the agent follows it".
+
+## Tester-only features
+Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y7q1yo/my_idle_rpg_went_from_600_to_1800_daily_players/#:~:text=4.%20Test%20new%20features
+- Deploy a new system switched on only for chosen tester accounts; real players' sessions find what bots don't.
+- Turn it on for everyone with a configuration change, not another deployment.
+- Give the agent a skill for this flow that keeps the lessons from earlier rollouts.
+
+## The first ten minutes
+From the thread under the idle-RPG post, where new players said they didn't know what was going on:
+- **Watch someone new play it cold** and note what they don't understand or take long to find (SushiMasterPro). The developer and the agent both know too much to see it.
+- **Teach the goal first**: what the player is trying to do and why, before any mechanic (Dragonheart91).
+- An in-world guide character with a reason to talk can give the starting advice, and info buttons can call it back later (Dragonheart91, hamsterpowerco).
+- "Jump straight in" vs a guided start is a measurable choice: the author kept jump-in because it retained best in their analytics. Decide with numbers, then fix the confusion it leaves.
 
 ## Giving the agent eyes
 Read: https://www.reddit.com/r/ClaudeGameDev/comments/1y8ftyn/what_ive_learned_making_games_with_ai_coding/#:~:text=10.%20Graphics%20and%20looks
