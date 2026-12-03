@@ -49,7 +49,7 @@ def profile_contents(profile: ET.Element) -> tuple[list[str], dict[int, str]]:
 
 def read_profile(nip: Path, name: str) -> tuple[list[str], dict[int, str]] | None:
     """Exes and settings for the named profile, or None if it is absent."""
-    root = ET.fromstring(read_nip_text(nip))
+    root = ET.fromstring(read_nip_text(nip))  # nosec B314 - local export made with NVIDIA Profile Inspector
     wanted = name.strip().lower()
     for profile in root.iter("Profile"):
         if profile.findtext("ProfileName", "").strip().lower() == wanted:
